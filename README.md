@@ -17,18 +17,23 @@ Strong foundation in **Machine Learning, NLP, data preprocessing, and model eval
 ---
 
 ## 🤖 Featured AI Projects
+## 🎓 Master’s Capstone Project – Senior Living Assistant
 
-### 🏡 Senior Living Assistant (Master’s Capstone)
-An AI-powered assistant designed to support **senior citizens, caregivers, and HR teams** by automating note-taking, extracting insights, and improving decision-making.
+**Senior Living Assistant** is an AI-powered consultation support system designed to help **senior citizens, caregivers, and HR teams** by automating note-taking, extracting actionable insights, and improving decision-making from conversations.
 
-**Highlights:**
+### Project Focus
 - NLP and LLM-based workflows to extract structured insights from unstructured conversations
-- Focus on usability, accessibility, and business adoption
-- Ethical AI and real-world impact considerations
+- Emphasis on usability, accessibility, and business adoption
+- Consideration of ethical AI practices and real-world impact
 
-🔗 Repository:  
+### Team Repository
 https://github.com/Jennyyy-G/senior_living_assistant
 
+### My Contributions
+- Led backend and cloud integration components
+- Implemented AI-driven transcription and information extraction workflows
+- Contributed to system architecture, deployment planning, and technical documentation
+- Collaborated with cross-functional team members on requirements gathering, testing, and delivery
 ---
 
 ### 💬 Sarcasm Detection in Plain Text (Machine Learning | NLP)
